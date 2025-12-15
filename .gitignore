@@ -1,0 +1,69 @@
+# Byte-compiled / optimized
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+eggs/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Virtual environments
+.env
+.venv/
+env/
+venv/
+ENV/
+
+# Python tooling caches
+.mypy_cache/
+.pytest_cache/
+.coverage
+.tox/
+.nox/
+htmlcov/
+
+# Logs
+*.log
+
+# SQLite and local Chroma DB
+chroma.sqlite3
+*.sqlite3
+local_chroma_db/
+local_chroma_db/**
+
+# Temporary uploaded PDFs and build artifacts
+temp_pdfs/
+temp_pdfs/**
+
+# Streamlit
+.streamlit/
+.streamlit/config.toml
+
+# VS Code / JetBrains / editors
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Jupyter
+.ipynb_checkpoints
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Secrets and config
+*.env
+.env.*
+secrets.json
+credentials.json
+
+# Misc
+Pipfile.lock
